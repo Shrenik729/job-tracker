@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  background-image: url("/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #1f2933;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(174, 152, 80, 0.92);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+.header {
+  margin: 0px auto;
+  text-align: center;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #c7d2fe;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #4f46e5;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.Applied {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.Interview {
+  background: #fef3c7;
+  color: #92400e;
+}
+.Offer {
+  background: #dcfce7;
+  color: #166534;
+}
+.Rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.form input,
+.form select,
+.container input {
+  height: 35px;
+  padding: 0 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  box-sizing: border-box;
+  margin-left: 15px;
+}
+
+.form button {
+  height: 48px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.form {
+  margin: 0px auto;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.job-card-small {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #c7d2fe;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 680px; /* keeps it left aligned */
+}
+
+.job-role {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.job-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.ai-style-change-1 {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #9b9dd5;
+  color: #070522;
+}
